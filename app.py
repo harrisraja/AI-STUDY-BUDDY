@@ -7,5 +7,5 @@ with grd.Blocks() as demo:
     question=grd.Textbox(label="Ask a question about the pdf")
     submit_btn=grd.Button("Get Answer")
 demo.launch()
-fff
+
 
