@@ -1,15 +1,15 @@
-# 📚 AI STUDY BUDDY
+AI STUDY BUDDY
 
 An AI-powered study assistant that allows students to upload PDF documents and interact with their study materials through an interactive chat interface.
 
-## 🛠️ Technologies Used
+Technologies Used
 
 - **Python:** Used for backend development.
 - **Groq:** Provides AI-powered responses.
 - **PyMuPDF:** Extracts text from PDF documents.
 - **Gradio:** Provides the user interface.
 
-## ✨ Features
+Features
 
 - Upload PDF documents.
 - Extract text from PDFs.
@@ -17,7 +17,7 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 - Get AI-powered responses.
 - Interact with your study materials through chat.
 
-## 🌐 Live Demo
+Live Demo
 
 [🚀 Try AI Study Buddy](https://huggingface.co/spaces/legentraja/AI-STUDY-BUDDY)
 
