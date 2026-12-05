@@ -8,8 +8,6 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 
 ## Features
 
-## ✨ Features
-
 - **Upload any PDF**: notes, textbooks, research papers, or assignments
 - **Chat with your document**: ask questions in plain language and get answers based on the PDF's content
 - **Fast AI responses**: powered by Groq's LLM API
