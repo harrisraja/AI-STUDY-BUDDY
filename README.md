@@ -15,7 +15,7 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 - **Simple web interface**: built with Gradio, with no setup beyond running one command
 - **Private API key handling**: keys are stored in a `.env` file and never pushed to GitHub
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Part | Tool |
 |------|------|
@@ -25,7 +25,7 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 | PDF parsing | PyMuPDF |
 | Config | python-dotenv |
 
-## 📖 How it works
+## How it works
 
 1. Upload a PDF
 2. The app extracts its text
