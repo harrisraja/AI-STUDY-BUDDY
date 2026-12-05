@@ -1,6 +1,8 @@
 AI STUDY BUDDY
 
 An AI-powered study assistant that allows students to upload PDF documents and interact with their study materials through an interactive chat interface.
+<img width="2560" height="1117" alt="image" src="https://github.com/user-attachments/assets/dbe84d64-62b4-423a-b6bd-e9d0170da7fa" />
+
 
 Technologies Used
 
