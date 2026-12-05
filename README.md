@@ -8,11 +8,31 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 
 ## Features
 
-- Upload PDF documents.
-- Extract text from PDFs.
-- Ask questions about uploaded study materials.
-- Get AI-powered responses.
-- Interact with your study materials through chat.
+## ✨ Features
+
+- **Upload any PDF**: notes, textbooks, research papers, or assignments
+- **Chat with your document**: ask questions in plain language and get answers based on the PDF's content
+- **Fast AI responses**: powered by Groq's LLM API
+- **Accurate text extraction**: PDF content is read with PyMuPDF
+- **Simple web interface**: built with Gradio, with no setup beyond running one command
+- **Private API key handling**: keys are stored in a `.env` file and never pushed to GitHub
+
+## 🛠️ Tech Stack
+
+| Part | Tool |
+|------|------|
+| Language | Python |
+| UI | Gradio |
+| LLM | Groq API |
+| PDF parsing | PyMuPDF |
+| Config | python-dotenv |
+
+## 📖 How it works
+
+1. Upload a PDF
+2. The app extracts its text
+3. Your question and the PDF content are sent to the LLM
+4. The answer appears in the chat
 
 ## Built with
 
