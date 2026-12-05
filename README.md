@@ -7,6 +7,13 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 
 [🚀 Try AI Study Buddy](https://huggingface.co/spaces/legentraja/AI-STUDY-BUDDY)
 
+## Features
+
+- Upload PDF documents.
+- Extract text from PDFs.
+- Ask questions about uploaded study materials.
+- Get AI-powered responses.
+- Interact with your study materials through chat.
 
 Technologies Used
 
@@ -15,13 +22,7 @@ Technologies Used
 - **PyMuPDF:** Extracts text from PDF documents.
 - **Gradio:** Provides the user interface.
 
-Features
 
-- Upload PDF documents.
-- Extract text from PDFs.
-- Ask questions about uploaded study materials.
-- Get AI-powered responses.
-- Interact with your study materials through chat.
 
 
 
