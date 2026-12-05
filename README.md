@@ -15,7 +15,7 @@ An AI-powered study assistant that allows students to upload PDF documents and i
 - Get AI-powered responses.
 - Interact with your study materials through chat.
 
-Technologies Used
+## Built with
 
 - **Python:** Used for backend development.
 - **Groq:** Provides AI-powered responses.
